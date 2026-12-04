@@ -2,8 +2,8 @@
   "adminlog_last_id": 3678057687556,
   "chat": "arqueologiadigital",
   "chat_id": 1148437212,
-  "last_id": 42966,
-  "last_sync": "2026-12-03T06:10:58Z",
+  "last_id": 42972,
+  "last_sync": "2026-12-04T06:06:35Z",
   "scans": [
     {
       "at": "2026-11-09T00:56:45Z",
@@ -169,6 +169,11 @@
       "at": "2026-12-03T06:10:48Z",
       "max_id": 42966,
       "min_id": 42049
+    },
+    {
+      "at": "2026-12-04T06:06:26Z",
+      "max_id": 42972,
+      "min_id": 42149
     }
   ],
   "title": "Arqueologia Digital e Preservação Histórica por meio da Emulação de Dispositivos Eletrônicos",
